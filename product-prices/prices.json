@@ -1,0 +1,107 @@
+{
+  "PRD-101": {
+    "name": "Divine Brass Ganesha Idol – Antique Gold Finish (7 Inch)",
+    "skuId": "SGE-IDOL-GAN-01",
+    "mrp": 2999,
+    "sellingPrice": 1699,
+    "purchasePrice": 920
+  },
+  "PRD-102": {
+    "name": "Adiyogi Shiva & Trishul Matte Onyx Statue (8.5 Inch)",
+    "skuId": "SGE-IDOL-ADI-02",
+    "mrp": 1899,
+    "sellingPrice": 1099,
+    "purchasePrice": 540
+  },
+  "PRD-103": {
+    "name": "Meditating Dhyana Buddha Tabletop Sculpture – Gold & Ivory",
+    "skuId": "SGE-IDOL-BUD-03",
+    "mrp": 2199,
+    "sellingPrice": 1299,
+    "purchasePrice": 680
+  },
+  "PRD-201": {
+    "name": "Sinchi Nomad 42L Waterproof Laptop & Travel Backpack",
+    "skuId": "SGE-BAG-NOM-01",
+    "mrp": 3499,
+    "sellingPrice": 1899,
+    "purchasePrice": 1050
+  },
+  "PRD-202": {
+    "name": "Sinchi AeroShell 20-Inch Polycarbonate Cabin Trolley",
+    "skuId": "SGE-BAG-CAB-02",
+    "mrp": 6999,
+    "sellingPrice": 3699,
+    "purchasePrice": 2150
+  },
+  "PRD-203": {
+    "name": "Urban Gym & Weekend Duffel Bag with Shoe Compartment",
+    "skuId": "SGE-BAG-DUF-03",
+    "mrp": 2299,
+    "sellingPrice": 1199,
+    "purchasePrice": 620
+  },
+  "PRD-301": {
+    "name": "CloudSoft Organic Cotton Baby Head-Shaping Mustard Pillow",
+    "skuId": "SGE-BBY-PIL-01",
+    "mrp": 999,
+    "sellingPrice": 549,
+    "purchasePrice": 245
+  },
+  "PRD-302": {
+    "name": "Sinchi Little 4-Piece Baby Bedding & Bolster Safety Set",
+    "skuId": "SGE-BBY-BOL-02",
+    "mrp": 1999,
+    "sellingPrice": 1149,
+    "purchasePrice": 590
+  },
+  "PRD-303": {
+    "name": "BPA-Free Food-Grade Silicone Baby Feeding & Suction Bowl Kit",
+    "skuId": "SGE-BBY-FED-03",
+    "mrp": 1499,
+    "sellingPrice": 849,
+    "purchasePrice": 410
+  },
+  "PRD-401": {
+    "name": "Sinchi ThermoPro 1000ml Copper-Lined Vacuum Flask & Cup Set",
+    "skuId": "SGE-KIT-FLS-01",
+    "mrp": 1599,
+    "sellingPrice": 899,
+    "purchasePrice": 450
+  },
+  "PRD-402": {
+    "name": "Borosilicate Glass Airtight Kitchen Storage Jar Set (6 Pack)",
+    "skuId": "SGE-KIT-STR-02",
+    "mrp": 2499,
+    "sellingPrice": 1399,
+    "purchasePrice": 740
+  },
+  "PRD-501": {
+    "name": "Sinchi Minimalist RFID-Blocking Full-Grain Leather Wallet",
+    "skuId": "SGE-LFS-WAL-01",
+    "mrp": 1799,
+    "sellingPrice": 899,
+    "purchasePrice": 410
+  },
+  "PRD-502": {
+    "name": "Polarized UV400 Carbon-Frame Wayfarer & Aviator Sunglasses",
+    "skuId": "SGE-LFS-SUN-02",
+    "mrp": 1999,
+    "sellingPrice": 949,
+    "purchasePrice": 390
+  },
+  "PRD-601": {
+    "name": "Sinchi Lumina Touch-Dimming LED Desk Lamp with Pen & Phone Dock",
+    "skuId": "SGE-GEN-LMP-01",
+    "mrp": 1499,
+    "sellingPrice": 799,
+    "purchasePrice": 380
+  },
+  "PRD-602": {
+    "name": "TurboClean 120W Cordless Car & Home Mini Vacuum + Blower",
+    "skuId": "SGE-GEN-VAC-02",
+    "mrp": 2499,
+    "sellingPrice": 1349,
+    "purchasePrice": 690
+  }
+}

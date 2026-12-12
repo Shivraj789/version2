@@ -1,0 +1,6 @@
+{
+  "name": "Sinchi.shop",
+  "description": "Official online storefront and ERP platform of Sinchi Global Enterprises connected to Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #111022;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom utility classes for Sinchi.shop */
+.hero-mesh-bg {
+  background: radial-gradient(circle at 15% 20%, rgba(251, 146, 60, 0.14), transparent 45%),
+    radial-gradient(circle at 82% 28%, rgba(111, 71, 255, 0.16), transparent 50%),
+    linear-gradient(135deg, #fdfbff 0%, #f5f3ff 55%, #fff8f1 100%);
+}
+
+.offer-banner-bg {
+  background: radial-gradient(circle at 75% 50%, rgba(139, 92, 246, 0.24), transparent 55%),
+    linear-gradient(120deg, #f5f3ff 0%, #ede9fe 52%, #fdf4ff 100%);
+}
+
+/* Hide scrollbars cleanly where horizontal carousels are used */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Sea-wave subtle continuous keyframes */
+@keyframes seaWaveIdle {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-7px) rotate(-0.8deg);
+  }
+  50% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  75% {
+    transform: translateY(7px) rotate(0.8deg);
+  }
+}
+
+.sea-wave-idle {
+  animation: seaWaveIdle 5.2s ease-in-out infinite;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

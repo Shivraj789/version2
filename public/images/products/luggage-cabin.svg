@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f1f5f9"/><stop offset="100%" stop-color="#e2e8f0"/></linearGradient></defs>
+    <rect width="400" height="320" fill="url(#g)"/>
+    <ellipse cx="200" cy="276" rx="95" ry="14" fill="#0f172a" fill-opacity="0.08"/>
+    <rect x="145" y="95" width="110" height="175" rx="22" fill="#475569"/><rect x="163" y="115" width="74" height="135" rx="12" fill="none" stroke="#94a3b8" stroke-width="3"/><line x1="185" y1="55" x2="185" y2="95" stroke="#64748b" stroke-width="6"/><line x1="215" y1="55" x2="215" y2="95" stroke="#64748b" stroke-width="6"/><rect x="176" y="48" width="48" height="14" rx="7" fill="#6366f1"/><circle cx="163" cy="278" r="10" fill="#1e293b"/><circle cx="237" cy="278" r="10" fill="#1e293b"/>
+    <text x="200" y="302" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#475569">AeroShell 20" Cabin</text>
+  </svg>
